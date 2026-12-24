@@ -1,0 +1,22 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Downloaded raw dataset
+data/raw/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment-specific Streamlit agent skills
+.agents/skills/developing-with-streamlit/
+.agents/
